@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<!-- saved from url=(0056)file:///C:/Users/rjada/Downloads/campaign_360.html#pitch -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGNITE AGENCY — 360° Campaign: FUEGO HOT SAUCE</title>
+<link href="./IGNITE AGENCY — 360° Campaign_ FUEGO HOT SAUCE_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --fire: #FF2D00;
+    --ember: #FF6B1A;
+    --gold: #FFB800;
+    --smoke: #1A1A1A;
+    --ash: #2E2E2E;
+    --cream: #FFF8F0;
+    --ghost: rgba(255,255,255,0.07);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--smoke);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  /* Custom cursor */
+  .cursor {
+    width: 16px; height: 16px;
+    background: var(--fire);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease, width 0.2s, height 0.2s, background 0.2s;
+    mix-blend-mode: screen;
+  }
+  .cursor-ring {
+    width: 40px; height: 40px;
+    border: 1px solid var(--ember);
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: all 0.15s ease;
+    opacity: 0.5;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 1000;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 3rem;
+    background: linear-gradient(to bottom, rgba(26,26,26,0.98), transparent);
+    backdrop-filter: blur(6px);
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 0.15em;
+    color: var(--fire);
+    text-shadow: 0 0 30px rgba(255,45,0,0.5);
+  }
+  .nav-logo span { color: var(--cream); }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav ul li a {
+    text-decoration: none;
+    color: rgba(255,248,240,0.6);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  nav ul li a:hover { color: var(--gold); }
+
+  /* SECTIONS */
+  section {
+    min-height: 100vh;
+    padding: 8rem 6rem 5rem;
+    position: relative;
+  }
+
+  /* HERO */
+  #hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(ellipse at 70% 50%, rgba(255,107,26,0.15) 0%, transparent 60%),
+                radial-gradient(ellipse at 10% 80%, rgba(255,45,0,0.1) 0%, transparent 50%),
+                var(--smoke);
+    overflow: hidden;
+  }
+  #hero::before {
+    content: '';
+    position: absolute;
+    right: -5%;
+    top: 10%;
+    width: 55vw;
+    height: 80vh;
+    background: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cellipse cx='200' cy='300' rx='180' ry='280' fill='rgba(255,45,0,0.04)'/%3E%3Cellipse cx='200' cy='300' rx='120' ry='200' fill='rgba(255,107,26,0.06)'/%3E%3Cellipse cx='200' cy='300' rx='60' ry='120' fill='rgba(255,184,0,0.08)'/%3E%3C/svg%3E") center/contain no-repeat;
+    animation: pulse 4s ease-in-out infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:0.6;transform:scale(1)} 50%{opacity:1;transform:scale(1.05)} }
+
+  .hero-tag {
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ember);
+    margin-bottom: 1.5rem;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .hero-tag::before { content:''; width:40px; height:1px; background:var(--ember); }
+
+  h1.headline {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(5rem, 12vw, 11rem);
+    line-height: 0.92;
+    letter-spacing: -0.01em;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+  h1.headline .fire-word {
+    color: var(--fire);
+    text-shadow: 0 0 60px rgba(255,45,0,0.4), 0 0 120px rgba(255,107,26,0.2);
+    display: block;
+  }
+
+  .hero-sub {
+    font-size: 1.1rem;
+    color: rgba(255,248,240,0.55);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-top: 2rem;
+    font-weight: 300;
+  }
+  .hero-cta {
+    margin-top: 3rem;
+    display: flex; gap: 1.5rem; align-items: center;
+  }
+  .btn-fire {
+    background: var(--fire);
+    color: #fff;
+    border: none;
+    padding: 1rem 2.5rem;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .btn-fire::after {
+    content:''; position:absolute; inset:0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.2), transparent);
+    opacity: 0; transition: opacity 0.3s;
+  }
+  .btn-fire:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255,45,0,0.4); }
+  .btn-fire:hover::after { opacity: 1; }
+  .btn-ghost {
+    color: var(--cream);
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,248,240,0.3);
+    padding-bottom: 2px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-ghost:hover { color: var(--gold); border-color: var(--gold); }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 3rem; left: 50%;
+    transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    font-size: 0.65rem; letter-spacing: 0.2em; color: rgba(255,248,240,0.3); text-transform: uppercase;
+    animation: bounce 2s ease-in-out infinite;
+  }
+  .scroll-hint::after { content:''; width:1px; height:50px; background: linear-gradient(to bottom, rgba(255,248,240,0.3), transparent); }
+  @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
+
+  /* SECTION LABELS */
+  .section-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    color: var(--fire);
+    margin-bottom: 0.8rem;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .section-number::after { content:''; flex:1; height:1px; background: linear-gradient(to right, var(--fire), transparent); max-width: 80px; }
+
+  h2.section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    line-height: 1;
+    letter-spacing: 0.02em;
+    margin-bottom: 3.5rem;
+    color: var(--cream);
+  }
+  h2.section-title em {
+    font-style: italic;
+    color: var(--fire);
+    font-family: 'Playfair Display', serif;
+  }
+
+  /* CARDS */
+  .card-grid {
+    display: grid;
+    gap: 1.5px;
+  }
+  .card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .card-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+  .card {
+    background: var(--ash);
+    padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+    border-left: 3px solid transparent;
+  }
+  .card:hover { background: #333; border-left-color: var(--fire); }
+  .card::before {
+    content: attr(data-num);
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    color: rgba(255,255,255,0.04);
+    line-height: 1;
+  }
+
+  .card-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+    color: var(--cream);
+    margin-bottom: 0.8rem;
+  }
+  .card p {
+    font-size: 0.88rem;
+    color: rgba(255,248,240,0.55);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+  .card .tag {
+    display: inline-block;
+    margin-top: 1.2rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ember);
+    border: 1px solid var(--ember);
+    padding: 0.3rem 0.7rem;
+  }
+
+  /* AGENCY SECTION */
+  #agency {
+    background: linear-gradient(135deg, var(--smoke) 0%, var(--ash) 100%);
+  }
+  .agency-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .agency-manifesto {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
+    line-height: 1.1;
+    color: var(--cream);
+  }
+  .agency-manifesto span { color: var(--fire); }
+  .agency-body p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+    color: rgba(255,248,240,0.65);
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+  }
+  .stat-row {
+    display: flex; gap: 3rem; margin-top: 2.5rem;
+  }
+  .stat { text-align: left; }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    color: var(--fire);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255,248,240,0.4);
+  }
+
+  /* BRIEFING */
+  #briefing { background: var(--smoke); }
+  .brief-block {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 1.5px;
+    margin-bottom: 1.5px;
+  }
+  .brief-label {
+    background: var(--fire);
+    padding: 2rem;
+    display: flex; align-items: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 0.1em;
+    color: #fff;
+  }
+  .brief-content {
+    background: var(--ash);
+    padding: 2rem 2.5rem;
+    font-size: 0.9rem;
+    line-height: 1.75;
+    color: rgba(255,248,240,0.7);
+    font-weight: 300;
+  }
+  .brief-content strong { color: var(--cream); font-weight: 700; }
+
+  /* BUYER PERSONA */
+  #persona { background: var(--ash); }
+  .persona-wrapper {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+  .persona-card {
+    background: var(--smoke);
+    padding: 3rem;
+    border-top: 3px solid var(--fire);
+  }
+  .persona-avatar {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--fire), var(--gold));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .persona-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    color: var(--cream);
+    letter-spacing: 0.05em;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .persona-age {
+    font-size: 0.78rem;
+    letter-spacing: 0.2em;
+    color: var(--ember);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+  }
+  .persona-traits {
+    display: flex; flex-direction: column; gap: 1.2rem;
+  }
+  .trait { display: flex; gap: 1rem; align-items: flex-start; }
+  .trait-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 2px; }
+  .trait-text { font-size: 0.87rem; color: rgba(255,248,240,0.65); line-height: 1.6; }
+  .trait-label { display: block; font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ember); margin-bottom: 0.2rem; }
+
+  .value-prop {
+    background: var(--smoke);
+    padding: 3rem;
+    border-top: 3px solid var(--gold);
+  }
+  .vp-statement {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: var(--cream);
+    margin-bottom: 2rem;
+  }
+  .vp-statement em { color: var(--gold); font-style: italic; font-family: 'Playfair Display', serif; }
+  .vp-pillars { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+  .pillar {
+    display: flex; gap: 1rem; align-items: center;
+    background: var(--ash); padding: 1rem 1.5rem;
+    border-left: 3px solid var(--ember);
+  }
+  .pillar-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem; color: var(--fire); line-height: 1; min-width: 30px;
+  }
+  .pillar-text { font-size: 0.85rem; color: rgba(255,248,240,0.7); line-height: 1.5; }
+  .pillar-text strong { color: var(--cream); display: block; }
+
+  /* OBJECTIVES */
+  #objectives { background: var(--smoke); }
+  .obj-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+  }
+  .obj-card {
+    background: var(--ash);
+    padding: 3rem 2.5rem;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s, background 0.3s;
+  }
+  .obj-card:hover { background: #2a2a2a; border-bottom-color: var(--fire); }
+  .obj-type {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--fire); margin-bottom: 1rem;
+  }
+  .obj-metric {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem; color: var(--gold); line-height: 1; margin-bottom: 0.5rem;
+  }
+  .obj-desc {
+    font-size: 0.88rem; color: rgba(255,248,240,0.6); line-height: 1.65; font-weight: 300;
+  }
+  .obj-timeline {
+    margin-top: 1.5rem;
+    font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(255,248,240,0.3);
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .obj-timeline::before { content:'⏱'; }
+
+  /* ACTION PLAN */
+  #action { background: var(--ash); }
+  .atl-btl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .atl, .btl {
+    padding: 0;
+  }
+  .atl-header, .btl-header {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.2em;
+    padding: 1.2rem 2rem;
+    margin-bottom: 1.5px;
+  }
+  .atl-header { background: var(--fire); color: #fff; }
+  .btl-header { background: var(--gold); color: var(--smoke); }
+
+  .action-item {
+    background: var(--smoke);
+    padding: 1.8rem 2rem;
+    margin-bottom: 1.5px;
+    display: flex; gap: 1.5rem; align-items: flex-start;
+    transition: background 0.2s;
+  }
+  .action-item:hover { background: #222; }
+  .action-week {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem; color: var(--ember); min-width: 60px; line-height: 1.2;
+  }
+  .action-week small { display: block; font-size: 0.6rem; letter-spacing: 0.1em; color: rgba(255,248,240,0.3); font-family: 'DM Sans', sans-serif; font-weight: 300; }
+  .action-body h4 {
+    font-size: 0.9rem; font-weight: 700; color: var(--cream); margin-bottom: 0.3rem;
+  }
+  .action-body p {
+    font-size: 0.8rem; color: rgba(255,248,240,0.5); line-height: 1.6; font-weight: 300;
+  }
+
+  /* CREATIVE CONCEPT */
+  #creative {
+    background: var(--smoke);
+    position: relative;
+    overflow: hidden;
+  }
+  #creative::before {
+    content: 'BURN';
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 25vw;
+    color: rgba(255,45,0,0.04);
+    line-height: 1;
+    pointer-events: none;
+    letter-spacing: -0.05em;
+  }
+  .creative-concept {
+    background: linear-gradient(135deg, var(--fire) 0%, #FF4500 50%, var(--ember) 100%);
+    padding: 4rem;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 3rem;
+  }
+  .creative-concept::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .concept-label {
+    font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6); margin-bottom: 1rem;
+  }
+  .concept-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 8vw, 7rem);
+    color: #fff;
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    text-shadow: 0 4px 40px rgba(0,0,0,0.3);
+  }
+  .concept-tagline {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.85);
+    font-style: italic;
+  }
+  .creative-executions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+  }
+  .exec {
+    background: var(--ash);
+    padding: 2.5rem;
+    border-top: 2px solid var(--ash);
+    transition: border-top-color 0.3s;
+  }
+  .exec:hover { border-top-color: var(--ember); }
+  .exec-type {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--ember); margin-bottom: 1rem;
+  }
+  .exec h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem; color: var(--cream); letter-spacing: 0.05em; margin-bottom: 0.8rem;
+  }
+  .exec p { font-size: 0.85rem; color: rgba(255,248,240,0.55); line-height: 1.7; font-weight: 300; }
+
+  /* GUERRILLA */
+  #guerrilla {
+    background: #0D0D0D;
+    border-top: 1px solid rgba(255,45,0,0.3);
+    border-bottom: 1px solid rgba(255,45,0,0.3);
+  }
+  .guerrilla-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 0.95;
+    margin-bottom: 3rem;
+  }
+  .guerrilla-title .g-line1 { color: rgba(255,248,240,0.2); display: block; }
+  .guerrilla-title .g-line2 { color: var(--fire); display: block; text-shadow: 0 0 60px rgba(255,45,0,0.5); }
+  .guerrilla-title .g-line3 { color: rgba(255,248,240,0.2); display: block; }
+  .g-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5px;
+  }
+  .g-action {
+    background: #161616;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .g-action:hover { background: #1c1c1c; }
+  .g-action.featured {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #1a0a00, #2a0d00);
+    border: 1px solid rgba(255,45,0,0.2);
+  }
+  .g-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;
+    color: rgba(255,45,0,0.08);
+    position: absolute; top: 1rem; right: 1.5rem;
+    line-height: 1;
+  }
+  .g-week {
+    font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--fire); margin-bottom: 1rem;
+  }
+  .g-action h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem; color: var(--cream); letter-spacing: 0.05em; margin-bottom: 1rem; line-height: 1.1;
+  }
+  .g-action p { font-size: 0.87rem; color: rgba(255,248,240,0.55); line-height: 1.75; font-weight: 300; }
+  .g-impact {
+    margin-top: 1.5rem;
+    display: flex; gap: 2rem;
+  }
+  .g-impact-item { text-align: left; }
+  .g-impact-num { font-family: 'Bebas Neue', sans-serif; font-size: 2rem; color: var(--gold); }
+  .g-impact-label { font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,248,240,0.3); }
+
+  /* CONTENT STRATEGY */
+  #content { background: var(--ash); }
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .content-column h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem; letter-spacing: 0.1em;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1.5px;
+  }
+  .owned h3 { background: var(--smoke); border-left: 3px solid var(--ember); }
+  .paid h3 { background: var(--smoke); border-left: 3px solid var(--gold); }
+  .content-item {
+    background: var(--smoke);
+    padding: 1.5rem;
+    margin-bottom: 1.5px;
+    display: flex; gap: 1rem; align-items: flex-start;
+  }
+  .content-icon { font-size: 1.4rem; }
+  .content-body h4 { font-size: 0.88rem; font-weight: 700; color: var(--cream); margin-bottom: 0.3rem; }
+  .content-body p { font-size: 0.78rem; color: rgba(255,248,240,0.5); line-height: 1.6; font-weight: 300; }
+  .freq {
+    display: inline-block; margin-top: 0.5rem;
+    font-size: 0.62rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--ember); border: 1px solid rgba(255,107,26,0.3); padding: 0.2rem 0.5rem;
+  }
+
+  /* MEDIA PLAN */
+  #media { background: var(--smoke); }
+  .media-table {
+    width: 100%; border-collapse: collapse;
+  }
+  .media-table th {
+    background: var(--fire);
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.15em;
+    padding: 1rem 1.5rem;
+    text-align: left;
+  }
+  .media-table td {
+    padding: 1.2rem 1.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    font-size: 0.85rem;
+    color: rgba(255,248,240,0.65);
+    background: var(--ash);
+    transition: background 0.2s;
+  }
+  .media-table tr:hover td { background: #333; }
+  .media-table td:first-child { color: var(--cream); font-weight: 700; }
+  .budget-bar-wrap { width: 100%; height: 6px; background: rgba(255,255,255,0.06); border-radius: 3px; }
+  .budget-bar { height: 100%; background: linear-gradient(to right, var(--fire), var(--ember)); border-radius: 3px; }
+  .media-total {
+    background: rgba(255,45,0,0.1);
+    border: 1px solid rgba(255,45,0,0.2);
+    padding: 2rem 3rem;
+    margin-top: 1.5px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .total-label { font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,248,240,0.4); }
+  .total-amount { font-family: 'Bebas Neue', sans-serif; font-size: 3rem; color: var(--gold); line-height: 1; }
+
+  /* FINAL PITCH */
+  #pitch {
+    background: radial-gradient(ellipse at center, rgba(255,45,0,0.12) 0%, transparent 70%), var(--smoke);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+  }
+  .pitch-pre { font-size: 0.75rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ember); margin-bottom: 2rem; }
+  .pitch-headline {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(4rem, 10vw, 9rem);
+    line-height: 0.95;
+    color: var(--cream);
+    margin-bottom: 2rem;
+  }
+  .pitch-headline .accent { color: var(--fire); text-shadow: 0 0 80px rgba(255,45,0,0.5); }
+  .pitch-body {
+    font-size: 1.05rem;
+    color: rgba(255,248,240,0.55);
+    max-width: 620px;
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 3rem;
+  }
+  .reasons {
+    display: flex; gap: 2rem; margin-bottom: 3rem;
+  }
+  .reason {
+    background: var(--ash);
+    padding: 2rem;
+    text-align: left;
+    width: 200px;
+    border-top: 2px solid var(--fire);
+  }
+  .reason-num { font-family: 'Bebas Neue', sans-serif; font-size: 2.5rem; color: var(--fire); line-height: 1; }
+  .reason-text { font-size: 0.8rem; color: rgba(255,248,240,0.6); line-height: 1.5; margin-top: 0.5rem; }
+
+  /* TIMELINE BAR */
+  .timeline {
+    padding: 4rem 6rem;
+    background: var(--ash);
+    overflow-x: auto;
+  }
+  .timeline-label {
+    font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--fire); margin-bottom: 1.5rem;
+  }
+  .timeline-track {
+    display: flex; gap: 1.5px; align-items: stretch; min-width: 900px;
+  }
+  .timeline-week {
+    flex: 1;
+    min-width: 60px;
+  }
+  .tl-bar {
+    height: 8px;
+    margin-bottom: 0.5rem;
+  }
+  .tl-bar.atl { background: var(--fire); }
+  .tl-bar.btl { background: var(--gold); }
+  .tl-bar.guerrilla { background: var(--ember); }
+  .tl-bar.social { background: #4ECDC4; }
+  .tl-bar.empty { background: rgba(255,255,255,0.05); }
+  .tl-num {
+    font-size: 0.6rem; color: rgba(255,248,240,0.3); letter-spacing: 0.1em;
+    text-align: center;
+  }
+  .tl-legend {
+    display: flex; gap: 2rem; margin-top: 1.5rem; flex-wrap: wrap;
+  }
+  .tl-legend-item { display: flex; align-items: center; gap: 0.5rem; font-size: 0.72rem; color: rgba(255,248,240,0.5); }
+  .tl-dot { width: 10px; height: 10px; border-radius: 1px; }
+
+  /* FOOTER */
+  footer {
+    padding: 3rem 6rem;
+    background: #0D0D0D;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; color: var(--fire); letter-spacing: 0.15em; }
+  .footer-logo span { color: rgba(255,248,240,0.3); }
+  .footer-copy { font-size: 0.72rem; color: rgba(255,248,240,0.2); letter-spacing: 0.1em; }
+
+  /* ANIMATIONS */
+  .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 900px) {
+    section { padding: 6rem 2rem 4rem; }
+    .card-grid.cols-3, .card-grid.cols-4 { grid-template-columns: 1fr; }
+    .card-grid.cols-2 { grid-template-columns: 1fr; }
+    .agency-grid, .persona-wrapper, .atl-btl, .content-grid { grid-template-columns: 1fr; }
+    .obj-grid { grid-template-columns: 1fr; }
+    .creative-executions { grid-template-columns: 1fr; }
+    .g-actions { grid-template-columns: 1fr; }
+    .g-action.featured { grid-column: span 1; }
+    nav ul { display: none; }
+    .reasons { flex-wrap: wrap; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor" style="left: 1074px; top: 7px; width: 16px; height: 16px;"></div>
+<div class="cursor-ring" id="cursorRing" style="left: 1074px; top: 7px;"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">IGNITE<span>™</span></div>
+  <ul>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#agency" style="">Agency</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#briefing" style="">Brief</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#persona" style="">Persona</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#objectives" style="">Goals</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#creative" style="">Creative</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#guerrilla" style="">Guerrilla</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#media" style="">Media</a></li>
+    <li><a href="file:///C:/Users/rjada/Downloads/campaign_360.html#pitch" style="">Pitch</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-tag">360° Campaign Proposal — 12 Weeks</div>
+  <h1 class="headline">
+    MAKE THEM
+    <span class="fire-word">FEEL THE</span>
+    BURN.
+  </h1>
+  <p class="hero-sub">A full above-the-line, below-the-line, on and offline campaign for <strong>FUEGO HOT SAUCE</strong> — the challenger brand that's coming to steal the market by setting everything on fire. Figuratively.</p>
+  <div class="hero-cta">
+    <a href="file:///C:/Users/rjada/Downloads/campaign_360.html#agency" class="btn-fire">See The Campaign</a>
+    <a href="file:///C:/Users/rjada/Downloads/campaign_360.html#pitch" class="btn-ghost">Jump to Pitch →</a>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<!-- AGENCY -->
+<section id="agency">
+  <div class="section-number">01 — THE AGENCY</div>
+  <h2 class="section-title">Who We <em>Are</em></h2>
+  <div class="agency-grid fade-in visible">
+    <div>
+      <div class="agency-manifesto">
+        WE DON'T<br>MAKE ADS.<br>
+        <span>WE START</span><br>FIRES.
+      </div>
+      <div class="stat-row">
+        <div class="stat"><div class="stat-num">11+</div><div class="stat-label">Years Active</div></div>
+        <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Campaigns</div></div>
+        <div class="stat"><div class="stat-num">34</div><div class="stat-label">Awards</div></div>
+      </div>
+    </div>
+    <div class="agency-body">
+      <p><strong>IGNITE™ Creative Agency</strong> was founded in 2014 with one obsession: making brands impossible to ignore. We specialize in challenger brand strategy, experiential marketing, and cultural disruption for the food &amp; beverage, lifestyle, and entertainment sectors.</p>
+      <p>Our 360° approach means every touchpoint — from a billboard to a TikTok comment to a pop-up event on a Tuesday morning — is engineered to create the same emotional reaction: <em>I have to try that.</em></p>
+      <p>We don't believe in safe campaigns. We believe in campaigns that make people talk, share, tattoo your logo on their arm (yes, we've made that happen). Our team of 60 creatives, strategists, media buyers, and data analysts operates across Madrid, New York, and Mexico City.</p>
+      <div class="card-grid cols-2" style="margin-top:2rem; gap:1.5px;">
+        <div class="card" data-num="I"><div class="card-icon">🔥</div><h3>Challenger Brand DNA</h3><p>We fight Goliath for a living. Every tool we have is built to punch above weight.</p></div>
+        <div class="card" data-num="II"><div class="card-icon">📡</div><h3>Full-Funnel Precision</h3><p>Awareness to conversion, we engineer every step with data and creativity in equal measure.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRIEFING -->
+<section id="briefing">
+  <div class="section-number">02 — THE BRIEF</div>
+  <h2 class="section-title">What We <em>Heard</em></h2>
+  <div class="fade-in visible">
+    <div class="brief-block">
+      <div class="brief-label">THE CLIENT</div>
+      <div class="brief-content"><strong>FUEGO HOT SAUCE</strong> — A 3-year-old artisanal hot sauce brand from Seville, Spain. Exceptional product quality (small-batch, locally sourced peppers), but invisible in the market outside niche food communities. Revenue: €800K/year. Ambition: €4M in 24 months.</div>
+    </div>
+    <div class="brief-block">
+      <div class="brief-label">THE PROBLEM</div>
+      <div class="brief-content">The hot sauce category in Spain and Southern Europe is <strong>owned by American and Mexican imports</strong>. Fuego is Spanish, premium, and genuinely better — but nobody knows it exists. The brand has no social presence, zero PR, and sells primarily through one regional distributor and their own website.</div>
+    </div>
+    <div class="brief-block">
+      <div class="brief-label">THE BRIEF</div>
+      <div class="brief-content">Build brand awareness from near-zero to <strong>measurable cultural relevance</strong> within 12 weeks. Establish Fuego as THE premium European hot sauce. Trigger trial purchases at scale. Build a community that markets the brand FOR them. Set the stage for retail expansion.</div>
+    </div>
+    <div class="brief-block">
+      <div class="brief-label">THE INSIGHT</div>
+      <div class="brief-content">The spicy food audience is <strong>fanatically loyal, heavily online, and desperate for new obsessions</strong>. They are content creators by nature. They document every meal. They challenge each other. They share the burn. This is not a customer base — it's a community waiting to be activated. We don't need to talk to them. We need to give them something to say.</div>
+    </div>
+    <div class="brief-block">
+      <div class="brief-label">OUR PROMISE</div>
+      <div class="brief-content">In 12 weeks, Fuego will go from unknown to <strong>the brand everyone in the food scene is talking about</strong>. We will use guerrilla to create the spark, content to fan the flames, and paid media to ensure the fire reaches every corner of the market.</div>
+    </div>
+  </div>
+</section>
+
+<!-- BUYER PERSONA -->
+<section id="persona">
+  <div class="section-number">03 — BUYER PERSONA &amp; VALUE PROP</div>
+  <h2 class="section-title">Who We're <em>Talking To</em></h2>
+  <div class="persona-wrapper fade-in visible">
+    <div class="persona-card">
+      <div class="persona-avatar">🌶️</div>
+      <div class="persona-name">ALEX "FUEGO" RAMÍREZ</div>
+      <div class="persona-age">Primary Persona · 24–35 · Urban Millennial/Gen Z</div>
+      <div class="persona-traits">
+        <div class="trait">
+          <div class="trait-icon">📍</div>
+          <div class="trait-text"><span class="trait-label">Where They Live</span>Madrid, Barcelona, Seville, Valencia. Young urban professional. Shares a flat. Eats out 4x/week, cooks "seriously" on weekends.</div>
+        </div>
+        <div class="trait">
+          <div class="trait-icon">📱</div>
+          <div class="trait-text"><span class="trait-label">Digital Life</span>TikTok-first, Instagram-active. Follows food creators. Watches mukbangs. Participates in food challenges. Posts their meals 70% of the time.</div>
+        </div>
+        <div class="trait">
+          <div class="trait-icon">🧠</div>
+          <div class="trait-text"><span class="trait-label">Psychology</span>Craves authenticity. Suspicious of big brands. Will pay premium for local/artisanal. Loves being "first" — being the one who found something before it was cool.</div>
+        </div>
+        <div class="trait">
+          <div class="trait-icon">💸</div>
+          <div class="trait-text"><span class="trait-label">Spend Behavior</span>Willing to pay €12–18 for a premium hot sauce. Impulse-buys food products online. Subscribes to food boxes.</div>
+        </div>
+        <div class="trait">
+          <div class="trait-icon">🔥</div>
+          <div class="trait-text"><span class="trait-label">The Pain Point</span>"Every 'premium' hot sauce I find is either too mild or from a brand that's trying too hard. I want something that actually burns and actually tastes like something."</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="value-prop">
+        <div class="vp-statement">The only hot sauce that<br>makes you <em>feel alive.</em></div>
+        <p style="font-size:0.88rem;color:rgba(255,248,240,0.55);line-height:1.7;font-weight:300;">Fuego is not condiment. It's an experience. Made from single-origin Nora and Carolina Reaper peppers grown in Extremadura, aged 6 months, and bottled without compromise. This is what fire tastes like when someone actually cares.</p>
+        <div class="vp-pillars">
+          <div class="pillar"><div class="pillar-num">1</div><div class="pillar-text"><strong>Authentic Spanish Origin</strong>Local ingredients, local craft — in a market flooded with American imports.</div></div>
+          <div class="pillar"><div class="pillar-num">2</div><div class="pillar-text"><strong>Real Heat, Real Flavor</strong>Not just spicy. Complex. Smoky. Worthy of a photo.</div></div>
+          <div class="pillar"><div class="pillar-num">3</div><div class="pillar-text"><strong>Community Before Brand</strong>Fuego doesn't broadcast. It invites. You're not a customer — you're a member of the tribe.</div></div>
+          <div class="pillar"><div class="pillar-num">4</div><div class="pillar-text"><strong>Premium Without Pretension</strong>Elegant bottle design, accessible price, zero corporate bullshit.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section id="objectives">
+  <div class="section-number">04 — CAMPAIGN OBJECTIVES</div>
+  <h2 class="section-title">What We'll <em>Achieve</em></h2>
+  <div class="obj-grid fade-in visible">
+    <div class="obj-card">
+      <div class="obj-type">Brand Awareness</div>
+      <div class="obj-metric">2M+</div>
+      <div class="obj-desc">Total campaign impressions across paid and earned media within 12 weeks. Establish brand recognition among the 18–40 urban foodie segment in Spain's top 5 cities.</div>
+      <div class="obj-timeline">Weeks 1–12 (cumulative)</div>
+    </div>
+    <div class="obj-card">
+      <div class="obj-type">Digital Growth</div>
+      <div class="obj-metric">50K</div>
+      <div class="obj-desc">New Instagram + TikTok followers. 500+ UGC posts using #SienteLaLlama. Position Fuego as a go-to food content brand, not just a product.</div>
+      <div class="obj-timeline">Target: End of Week 12</div>
+    </div>
+    <div class="obj-card">
+      <div class="obj-type">Sales / Revenue</div>
+      <div class="obj-metric">+180%</div>
+      <div class="obj-desc">Online sales uplift versus the 12-week pre-campaign baseline. Drive 5,000+ unique first purchases. Average basket: €22 (bottle + bundle). Target: €110K GMV.</div>
+      <div class="obj-timeline">Weeks 4–12 (conversion phase)</div>
+    </div>
+    <div class="obj-card">
+      <div class="obj-type">PR &amp; Earned Media</div>
+      <div class="obj-metric">25+</div>
+      <div class="obj-desc">Media features, food blog reviews, and podcast mentions secured through guerrilla activations and influencer seeding. Zero paid editorial — all earned.</div>
+      <div class="obj-timeline">Weeks 2–10</div>
+    </div>
+    <div class="obj-card">
+      <div class="obj-type">Retail Doors</div>
+      <div class="obj-metric">3</div>
+      <div class="obj-desc">New regional distribution agreements — specialty food stores + at least one national supermarket chain pilot — activated by campaign momentum and data.</div>
+      <div class="obj-timeline">Weeks 8–12 (negotiation phase)</div>
+    </div>
+    <div class="obj-card">
+      <div class="obj-type">Community</div>
+      <div class="obj-metric">10K</div>
+      <div class="obj-desc">Email subscribers to "The Burn Report" newsletter. The owned channel that will sustain brand relevance after the campaign ends. High-intent, high-loyalty audience.</div>
+      <div class="obj-timeline">Weeks 6–12</div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTION PLAN -->
+<section id="action">
+  <div class="section-number">05 — ACTION PLAN</div>
+  <h2 class="section-title">Above &amp; Below <em>The Line</em></h2>
+  <div class="atl-btl fade-in visible">
+    <div class="atl">
+      <div class="atl-header">ATL — ABOVE THE LINE</div>
+      <div class="action-item">
+        <div class="action-week">W1–3<small>LAUNCH</small></div>
+        <div class="action-body"><h4>Out-of-Home: "El Fuego Está Aquí" Billboards</h4><p>6 high-traffic billboard locations in Madrid, Barcelona, Seville. Minimalist design: just the bottle, the tagline, and a QR that leads to a challenge. Zero explanation.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W2–6<small>BUILD</small></div>
+        <div class="action-body"><h4>Spotify Audio Campaign + Branded Playlist</h4><p>30-second audio spots targeting 22–35 in urban zones. Paired with "The Burn Playlist" — curated music for cooking, dining out, and surviving spicy food challenges.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W4–10<small>PEAK</small></div>
+        <div class="action-body"><h4>YouTube Pre-Roll: "First Time" Series</h4><p>3 x 15-second non-skippable pre-rolls showing real people's first reactions to Fuego. Unscripted. Authentic. Shot on iPhone.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W8–12<small>SCALE</small></div>
+        <div class="action-body"><h4>TV Spot: Late-Night Food Block (La Sexta/Cuatro)</h4><p>30-second spot during late-night food &amp; lifestyle programming. Targets the 25–40 segment, bridges the OOH awareness to direct purchase intent.</p></div>
+      </div>
+    </div>
+    <div class="btl">
+      <div class="btl-header">BTL — BELOW THE LINE</div>
+      <div class="action-item">
+        <div class="action-week">W1–2<small>SEED</small></div>
+        <div class="action-body"><h4>Influencer Dark Seeding</h4><p>Send unbranded mystery boxes to 80 micro-influencers (10K–200K). No brief. No instruction. Let curiosity do the work. Unbox = organic content moment.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W3–5<small>ACTIVATE</small></div>
+        <div class="action-body"><h4>"Siente La Llama" UGC Challenge</h4><p>TikTok challenge: film your first taste of Fuego, dare someone else, tag the brand. Seeded by 10 macro influencers simultaneously to create critical mass.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W6–8<small>EVENTS</small></div>
+        <div class="action-body"><h4>Pop-Up "Fuego Lab" Experience</h4><p>3-day immersive brand experience in Madrid. Cooking classes with chef partners. Spice tolerance stations. Merch. Email capture. PR bait. Instagrammable at every corner.</p></div>
+      </div>
+      <div class="action-item">
+        <div class="action-week">W9–12<small>RETAIN</small></div>
+        <div class="action-body"><h4>Email / WhatsApp Loyalty Program</h4><p>"The Inner Circle" — exclusive recipes, early access to new variants, challenges with prizes. Turns buyers into evangelists. Owned channel, zero algorithm.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUERRILLA -->
+<section id="guerrilla">
+  <div class="section-number">06 — GUERRILLA STRATEGY</div>
+  <div class="guerrilla-title">
+    <span class="g-line1">PREDICTABLE</span>
+    <span class="g-line2">IS THE</span>
+    <span class="g-line3">ENEMY.</span>
+  </div>
+  <div class="g-actions fade-in visible">
+    <div class="g-action featured">
+      <div class="g-number">01</div>
+      <div class="g-week">🔥 Week 1 — Madrid · Atocha Station</div>
+      <h3>THE INVISIBLE BOTTLE STUNT</h3>
+      <p>We place a life-size Fuego bottle prop in the middle of Atocha station with a single sign: <strong>"Don't touch this."</strong> No brand name. No explanation. Just the bottle and a QR code underneath. Security (hired actors) "guard" it. The internet does the rest. We seed the location to 5 creators with a 30-minute head start.</p>
+      <p style="margin-top:1rem;">Estimated earned reach from social sharing and news pickup: <strong>300K–800K impressions in 48 hours.</strong></p>
+      <div class="g-impact">
+        <div class="g-impact-item"><div class="g-impact-num">48H</div><div class="g-impact-label">Deployment</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">800K</div><div class="g-impact-label">Est. Earned Reach</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">€3K</div><div class="g-impact-label">Total Cost</div></div>
+      </div>
+    </div>
+    <div class="g-action">
+      <div class="g-number">02</div>
+      <div class="g-week">⚡ Week 2 — Barcelona · Born District</div>
+      <h3>CHALK DARE FLOORS</h3>
+      <p>Giant chalk stencils appear overnight on the pavements of Barcelona's most trafficked food streets: <strong>"¿Eres capaz?"</strong> (Are you capable?) with an arrow pointing to a nearby restaurant that secretly serves a Fuego-spiked dish as a "mystery menu item" that week.</p>
+      <div class="g-impact">
+        <div class="g-impact-item"><div class="g-impact-num">12</div><div class="g-impact-label">Locations</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">5</div><div class="g-impact-label">Partner Restaurants</div></div>
+      </div>
+    </div>
+    <div class="g-action">
+      <div class="g-number">03</div>
+      <div class="g-week">🌶️ Week 4 — Nationwide · Food Delivery</div>
+      <h3>THE UNINVITED GUEST</h3>
+      <p>We partner with 3 Glovo/Uber Eats restaurants to include a mini Fuego sampler bottle in 2,000 random orders — completely unannounced. Recipients open their food and find something they didn't order. The confusion becomes content. <strong>#QuéEsEsto</strong> trends organically.</p>
+      <div class="g-impact">
+        <div class="g-impact-item"><div class="g-impact-num">2K</div><div class="g-impact-label">Surprise Drops</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">€8K</div><div class="g-impact-label">Total Cost</div></div>
+      </div>
+    </div>
+    <div class="g-action">
+      <div class="g-number">04</div>
+      <div class="g-week">🏆 Week 6 — Live Event · Mercado de San Miguel, Madrid</div>
+      <h3>THE PUBLIC BURN TRIBUNAL</h3>
+      <p>A live, theatrical "tribunal" where 3 celebrity food judges publicly test challengers' spice tolerance in front of a crowd. Fuego provides the "evidence." Filmed and live-streamed. Audience votes on social. Zero production budget — maximum spectacle. The winning challenger gets €1,000 in cash and a lifetime supply of Fuego.</p>
+      <div class="g-impact">
+        <div class="g-impact-item"><div class="g-impact-num">LIVE</div><div class="g-impact-label">Stream</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">3K+</div><div class="g-impact-label">Live Attendees</div></div>
+      </div>
+    </div>
+    <div class="g-action">
+      <div class="g-number">05</div>
+      <div class="g-week">🎨 Week 7–8 — Seville, Valencia, Bilbao</div>
+      <h3>LEGAL STREET MURAL TOUR</h3>
+      <p>Commission 6 local street artists in 3 cities to paint Fuego-themed murals in food districts — each telling a chapter of the "Spanish Fire" story. Each mural is an Instagrammable destination. Each comes with a plaque crediting the artist and a QR linking to their Instagram. Culture, not advertising.</p>
+      <div class="g-impact">
+        <div class="g-impact-item"><div class="g-impact-num">6</div><div class="g-impact-label">Murals</div></div>
+        <div class="g-impact-item"><div class="g-impact-num">3</div><div class="g-impact-label">Cities</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREATIVE CONCEPT -->
+<section id="creative">
+  <div class="section-number">07 — CREATIVE STRATEGY</div>
+  <h2 class="section-title">The <em>Concept</em></h2>
+  <div class="creative-concept fade-in visible">
+    <div class="concept-label">Campaign Creative Concept</div>
+    <div class="concept-name">SIENTE<br>LA LLAMA</div>
+    <div class="concept-tagline">"Feel The Flame." — A campaign about aliveness, not just heat.</div>
+  </div>
+  <div class="creative-executions fade-in visible">
+    <div class="exec">
+      <div class="exec-type">Brand Idea</div>
+      <h3>ALIVENESS AS IDENTITY</h3>
+      <p>Fuego doesn't just sell spice. It sells the feeling of being fully awake. The burn is a metaphor: for passion, for daring, for choosing a life that's actually felt. "Siente La Llama" connects the physical sensation of eating Fuego with the emotional state of living fully. Every ad, every post, every stunt should make people feel something — not just taste something.</p>
+    </div>
+    <div class="exec">
+      <div class="exec-type">Visual Identity Direction</div>
+      <h3>RAW. WARM. REAL.</h3>
+      <p>No studio lighting. No perfect plates. We shoot on location — kitchens, street markets, restaurants at 11pm. Warm amber tones, deep shadow, close-up texture. Every image looks like it was taken during the best meal of your life. Typography: bold, unpretentious, Spanish. Color palette: fire red, charred black, harvest gold. Nothing that looks like an ad.</p>
+    </div>
+    <div class="exec">
+      <div class="exec-type">Voice &amp; Tone</div>
+      <h3>CONFIDENT. DARING. NEVER SHOUT.</h3>
+      <p>Fuego doesn't beg for attention. It states facts. "This is the best hot sauce in Spain. You'll find out." Copy is short, declarative, sometimes funny. Never corporate. Never safe. Speaks like a person who's incredibly sure of themselves — because the product backs it up. In Spanish with English moments. Always bilingual-aware. Always culturally fluent.</p>
+    </div>
+    <div class="exec">
+      <div class="exec-type">Hero Video (30s)</div>
+      <h3>"THE MORNING AFTER FUEGO"</h3>
+      <p>A montage of the morning after: someone's half-empty Fuego bottle, sunlight through a kitchen window, the evidence of a great meal the night before. Voiceover: "Some things stay with you." Cut to product. "Fuego. Siente La Llama." Tone: nostalgic, warm, slightly cinematic. Feels like a memory — not a commercial.</p>
+    </div>
+    <div class="exec">
+      <div class="exec-type">Social Content Series</div>
+      <h3>#BURNJOURNAL</h3>
+      <p>Weekly creator-style content from "inside" Fuego — pepper harvests, the aging process, the farmers, the founders arguing about recipe #7. Makes the brand a documentary subject, not a marketing object. 3x/week on TikTok and Reels. Each video ends mid-sentence, driving comments. Comment reply IS the next video.</p>
+    </div>
+    <div class="exec">
+      <div class="exec-type">Print / OOH Copy Lines</div>
+      <h3>COPY SYSTEM</h3>
+      <p>"Hecho en España. Sentido en todas partes." / "If it doesn't scare you a little, it's not Fuego." / "American hot sauces called. They're nervous." / "Your tongue has been bored long enough." / "Not for everyone. But maybe for you." — 6-week rotating OOH copy. Same visual, rotating words.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTENT STRATEGY -->
+<section id="content">
+  <div class="section-number">08 — CONTENT STRATEGY</div>
+  <h2 class="section-title">Owned vs <em>Paid</em> Media</h2>
+  <div class="content-grid fade-in visible">
+    <div class="content-column owned">
+      <h3>🏠 OWNED MEDIA</h3>
+      <div class="content-item">
+        <div class="content-icon">📹</div>
+        <div class="content-body">
+          <h4>TikTok / Instagram Reels</h4>
+          <p>Behind-the-scenes, challenge content, recipe hacks using Fuego, founder storytelling, reaction compilations.</p>
+          <span class="freq">4x / week</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">📸</div>
+        <div class="content-body">
+          <h4>Instagram Feed</h4>
+          <p>High-quality food photography. Alternates between product, lifestyle, and UGC reposts (credited). Grid designed as an editorial magazine, not a brand page.</p>
+          <span class="freq">Daily</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">✉️</div>
+        <div class="content-body">
+          <h4>The Burn Report (Email)</h4>
+          <p>Weekly newsletter: 1 recipe, 1 spice fact, 1 challenge, 1 exclusive deal. 500-word max. Personal tone — from "the Fuego team" not "the brand."</p>
+          <span class="freq">Weekly</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">🌐</div>
+        <div class="content-body">
+          <h4>Website Blog: Fuego Journal</h4>
+          <p>SEO-optimized content: "Top 10 spicy dishes in Madrid," "The science of capsaicin," "Interview: Pepper farmer from Extremadura." Drives organic search and positions Fuego as a category authority.</p>
+          <span class="freq">2x / week</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">💬</div>
+        <div class="content-body">
+          <h4>WhatsApp Community "El Fuego Interno"</h4>
+          <p>Private group. First 1,000 members only. Exclusive drops, early access, direct feedback loop. Creates FOMO around membership itself.</p>
+          <span class="freq">3x / week</span>
+        </div>
+      </div>
+    </div>
+    <div class="content-column paid">
+      <h3>💰 PAID MEDIA</h3>
+      <div class="content-item">
+        <div class="content-icon">🎯</div>
+        <div class="content-body">
+          <h4>Meta Ads (Instagram + Facebook)</h4>
+          <p>Conversion and retargeting campaigns. Lookalike audiences built from email list and site visitors. Creative refreshed every 2 weeks to prevent fatigue.</p>
+          <span class="freq">Always-on · W3–12</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">🎵</div>
+        <div class="content-body">
+          <h4>TikTok Spark Ads</h4>
+          <p>Boost top-performing organic content as paid ads. Amplify influencer UGC with paid spend. Targets: 18–30, food content interest, Spain.</p>
+          <span class="freq">W2–10</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">🔍</div>
+        <div class="content-body">
+          <h4>Google Search Ads</h4>
+          <p>Target branded searches + category terms: "mejor salsa picante España," "comprar hot sauce artesanal," competitor brand terms. Low CPC, high intent.</p>
+          <span class="freq">Always-on · W1–12</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">🤝</div>
+        <div class="content-body">
+          <h4>Influencer Paid Partnerships</h4>
+          <p>5 macro influencers (500K–2M followers) for paid content at campaign peak weeks. Negotiated as content licenses for paid amplification.</p>
+          <span class="freq">W3, W6, W10</span>
+        </div>
+      </div>
+      <div class="content-item">
+        <div class="content-icon">📺</div>
+        <div class="content-body">
+          <h4>YouTube Pre-Roll + Programmatic Display</h4>
+          <p>Video pre-roll on food/cooking channels. Banner display on El País Gastro, Directo al Paladar, Gastronosfera. Frequency cap: 3x per user per week.</p>
+          <span class="freq">W4–12</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDIA PLAN -->
+<section id="media">
+  <div class="section-number">09 — MEDIA PLAN</div>
+  <h2 class="section-title">Where The <em>Money Goes</em></h2>
+
+  <!-- Timeline -->
+  <div class="timeline fade-in visible" style="padding: 2rem 0; background:transparent; margin-bottom: 3rem;">
+    <div class="timeline-label">12-Week Campaign Timeline</div>
+    <div class="timeline-track">
+      <!-- Week bars -->
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W1</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W2</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W3</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W4</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W5</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W6</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W7</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar guerrilla"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W8</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W9</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W10</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W11</div></div>
+      <div class="timeline-week"><div class="tl-bar atl"></div><div class="tl-bar empty"></div><div class="tl-bar btl"></div><div class="tl-bar social"></div><div class="tl-num">W12</div></div>
+    </div>
+    <div class="tl-legend">
+      <div class="tl-legend-item"><div class="tl-dot" style="background:var(--fire)"></div>ATL (OOH, TV, Spotify)</div>
+      <div class="tl-legend-item"><div class="tl-dot" style="background:var(--ember)"></div>Guerrilla Activations</div>
+      <div class="tl-legend-item"><div class="tl-dot" style="background:var(--gold)"></div>BTL (Events, Influencer)</div>
+      <div class="tl-legend-item"><div class="tl-dot" style="background:#4ECDC4"></div>Social &amp; Content</div>
+    </div>
+  </div>
+
+  <table class="media-table fade-in visible">
+    <thead>
+      <tr>
+        <th>Channel</th>
+        <th>Weeks Active</th>
+        <th>Objective</th>
+        <th>KPI</th>
+        <th>Budget Allocation</th>
+        <th>Budget (€)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>OOH Billboards</td>
+        <td>W1–W3</td>
+        <td>Brand Awareness</td>
+        <td>2M impressions</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:70%"></div></div></td>
+        <td>€28,000</td>
+      </tr>
+      <tr>
+        <td>Meta (IG + FB) Ads</td>
+        <td>W3–W12</td>
+        <td>Conversion + Retargeting</td>
+        <td>ROAS 3.5x</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:60%"></div></div></td>
+        <td>€24,000</td>
+      </tr>
+      <tr>
+        <td>TikTok Spark Ads</td>
+        <td>W2–W10</td>
+        <td>Reach + UGC Amplification</td>
+        <td>5M views</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:45%"></div></div></td>
+        <td>€18,000</td>
+      </tr>
+      <tr>
+        <td>Influencer Partnerships</td>
+        <td>W1, W6, W10</td>
+        <td>Awareness + Trust</td>
+        <td>500+ UGC posts</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:50%"></div></div></td>
+        <td>€20,000</td>
+      </tr>
+      <tr>
+        <td>Google Search + Display</td>
+        <td>W1–W12</td>
+        <td>Intent Capture + SEO</td>
+        <td>CPC &lt; €0.45</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:20%"></div></div></td>
+        <td>€8,000</td>
+      </tr>
+      <tr>
+        <td>Spotify Audio Ads</td>
+        <td>W2–W6</td>
+        <td>Brand Recall</td>
+        <td>1M listens</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:18%"></div></div></td>
+        <td>€7,000</td>
+      </tr>
+      <tr>
+        <td>YouTube Pre-Roll</td>
+        <td>W4–W12</td>
+        <td>Video Awareness</td>
+        <td>500K views</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:15%"></div></div></td>
+        <td>€6,000</td>
+      </tr>
+      <tr>
+        <td>TV Spot (La Sexta/Cuatro)</td>
+        <td>W8–W12</td>
+        <td>Broad Awareness</td>
+        <td>1.5M reach</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:30%"></div></div></td>
+        <td>€12,000</td>
+      </tr>
+      <tr>
+        <td>Guerrilla Activations</td>
+        <td>W1, W2, W4, W6, W7–8</td>
+        <td>PR + Earned Media</td>
+        <td>25+ press hits</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:35%"></div></div></td>
+        <td>€14,000</td>
+      </tr>
+      <tr>
+        <td>Fuego Lab Pop-Up Event</td>
+        <td>W6–W8</td>
+        <td>Trial + Community</td>
+        <td>3,000 attendees</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:28%"></div></div></td>
+        <td>€11,000</td>
+      </tr>
+      <tr>
+        <td>Content Production</td>
+        <td>W1–W12</td>
+        <td>All Channels</td>
+        <td>200+ assets</td>
+        <td><div class="budget-bar-wrap"><div class="budget-bar" style="width:30%"></div></div></td>
+        <td>€12,000</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="media-total fade-in visible">
+    <div>
+      <div class="total-label">Total Campaign Investment</div>
+      <div style="font-size:0.8rem;color:rgba(255,248,240,0.3);margin-top:0.3rem;">12-week 360° campaign · Spain-wide</div>
+    </div>
+    <div class="total-amount">€160,000</div>
+  </div>
+</section>
+
+<!-- FINAL PITCH -->
+<section id="pitch">
+  <div class="pitch-pre">Why IGNITE™ — Why FUEGO — Why Now</div>
+  <div class="pitch-headline">
+    DON'T BUY AN AD.<br>
+    <span class="accent">START A FIRE.</span>
+  </div>
+  <p class="pitch-body">The hot sauce market doesn't need another campaign. It needs a brand that earns its place in culture — not by shouting loudest, but by burning brightest. In 12 weeks, FUEGO goes from invisible to inevitable. We're not promising impressions. We're promising impact.</p>
+
+  <div class="reasons fade-in visible">
+    <div class="reason">
+      <div class="reason-num">01</div>
+      <div class="reason-text">Every euro is accounted for — with projected returns 3–5x the investment.</div>
+    </div>
+    <div class="reason">
+      <div class="reason-num">02</div>
+      <div class="reason-text">The creative concept is a platform — it scales beyond 12 weeks into a brand identity that lasts years.</div>
+    </div>
+    <div class="reason">
+      <div class="reason-num">03</div>
+      <div class="reason-text">Guerrilla + content = earned media that money can't buy. We build your audience, not just your reach.</div>
+    </div>
+    <div class="reason">
+      <div class="reason-num">04</div>
+      <div class="reason-text">The community we build — WhatsApp, email, TikTok — is yours forever. A real asset, not a rented audience.</div>
+    </div>
+    <div class="reason">
+      <div class="reason-num">05</div>
+      <div class="reason-text">We've done this before. We're not learning on your budget. We're executing with precision.</div>
+    </div>
+  </div>
+
+  <div style="border-top: 1px solid rgba(255,45,0,0.2); padding-top: 3rem; margin-top: 1rem; text-align:center;">
+    <div style="font-family:&#39;Bebas Neue&#39;,sans-serif; font-size:1.5rem; letter-spacing:0.2em; color:rgba(255,248,240,0.2); margin-bottom:1rem;">THE QUESTION ISN'T WHETHER YOU'RE READY.</div>
+    <div style="font-family:&#39;Bebas Neue&#39;,sans-serif; font-size:3rem; letter-spacing:0.1em; color:var(--cream);">THE QUESTION IS: <span style="color:var(--fire)">¿SIENTES LA LLAMA?</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">IGNITE<span>™ Creative Agency</span></div>
+  <div class="footer-copy">360° Campaign Proposal · FUEGO Hot Sauce · 12 Weeks · © 2026 IGNITE™</div>
+</footer>
+
+<script>
+  // Cursor
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; cursor.style.left = mx + 'px'; cursor.style.top = my + 'px'; });
+  function animRing() { rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12; ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; requestAnimationFrame(animRing); }
+  animRing();
+  document.querySelectorAll('a, button, .card, .obj-card, .exec, .g-action').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.style.width = '30px'; cursor.style.height = '30px'; });
+    el.addEventListener('mouseleave', () => { cursor.style.width = '16px'; cursor.style.height = '16px'; });
+  });
+
+  // Fade in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Nav active section highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('nav ul li a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 200) current = s.id; });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--gold)' : '';
+    });
+  });
+</script>
+
+
+</body></html>
